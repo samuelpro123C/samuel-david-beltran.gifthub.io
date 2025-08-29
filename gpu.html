@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tarjetas Gráficas</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            animation: fadeInDown 1.2s ease;
+        }
+
+        nav a {
+            color: #00c6ff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        nav a:hover {
+            color: #fff;
+            text-shadow: 0 0 8px #00c6ff;
+        }
+
+        .marco {
+            background: rgba(255,255,255,0.08);
+            border: 2px solid #00c6ff;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,198,255,0.3);
+            padding: 25px 35px;
+            margin: 25px 0;
+            width: 90%;
+            max-width: 700px;
+            text-align: left;
+        }
+
+        h2 {
+            color: #00c6ff;
+            margin-top: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background: rgba(0,0,0,0.2);
+        }
+        th, td {
+            border: 1px solid #00c6ff;
+            padding: 10px 8px;
+            text-align: center;
+        }
+        th {
+            background: #00c6ff;
+            color: #0f2027;
+        }
+        tr:nth-child(even) {
+            background: rgba(0,198,255,0.08);
+        }
+
+        a {
+            color: #00c6ff;
+            text-decoration: none;
+        }
+        a:hover {
+            color: #fff;
+            text-shadow: 0 0 8px #00c6ff;
+        }
+
+        img {
+            display: block;
+            margin: 0 auto;
+            border-radius: 10px;
+            box-shadow: 0 0 15px #00c6ff44;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer {
+            margin: 40px 0 10px 0;
+            font-size: 0.9em;
+            opacity: 0.8;
+            text-align: center;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tarjetas Gráficas (GPU)</h1>
+        <nav><a href="index.html">Volver al índice</a></nav>
+    </header>
+    <section class="marco">
+        <h2>Introducción</h2>
+        <p>Visión general creada por IA
+Una GPU (Unidad de Procesamiento Gráfico) es un circuito electrónico especializado que acelera el procesamiento de gráficos por computadora, como imágenes, videos y juegos. Su arquitectura de procesamiento en paralelo le permite realizar múltiples tareas simultáneamente, lo que la hace muy eficiente para tareas computacionales complejas. Además de los gráficos, las GPU son fundamentales para el desarrollo de la inteligencia artificial (IA), el aprendizaje automático (ML), el blockchain y otras tecnologías emergentes que requieren el procesamiento masivo de datos. </p>
+        <details>
+            <summary><strong>¿Qué hace una GPU?</strong></summary>
+            <ul>
+                <li><p>Procesan gráficos:</p>
+<p>Las GPU son el motor detrás de los elementos visuales de una computadora, manejando el renderizado de imágenes, efectos visuales y la ejecución de juegos. </li></p>
+                <li><p></p>Permiten la computación de alto rendimiento (HPC):
+<p></p>Son utilizadas en campos como la ciencia de datos, la simulación y el análisis de grandes volúmenes de información en disciplinas como la astrofísica, la medicina y la predicción del clima. </li>
+                <li><p></p>Aceleran la IA y el ML:
+<p></p>Gracias a su capacidad de procesamiento paralelo, las GPU son cruciales para entrenar modelos de inteligencia artificial y aprendizaje automático de manera eficiente.</li>
+            </ul>
+        </details>
+        <details>
+            <summary><strong>Consejos para elegir una GPU</strong></summary>
+            <ul>
+                <li>Considera la resolución y tipo de juegos o programas que usarás.</li>
+                <li>Verifica la compatibilidad con tu fuente de poder y gabinete.</li>
+                <li>La cantidad de VRAM es importante para tareas exigentes.</li>
+            </ul>
+        </details>
+    </section>
+    <section class="marco">
+        <h2>Comparación de GPUs</h2>
+        <table>
+            <tr><th>Modelo</th><th>VRAM</th><th>Uso</th><th>Precio</th></tr>
+            <tr><td>NVIDIA RTX 4090</td><td>24 GB</td><td>Gaming/IA</td><td>Muy Alto</td></tr>
+            <tr><td>AMD RX 7900 XT</td><td>20 GB</td><td>Gaming/Render</td><td>Alto</td></tr>
+            <tr><td>NVIDIA RTX 3060</td><td>12 GB</td><td>Gaming 1080p</td><td>Medio</td></tr>
+        </table>
+    </section>
+    <section class="marco">
+        <h2>Imagen de Ejemplo</h2>
+        <img src="img/gpu1.jfif" alt="Tarjeta Gráfica" width="400">
+        <details>
+            <summary>Partes de una GPU</summary>
+            <ul>
+                <li>Procesador gráfico (chip GPU)</li>
+                <li>Memoria VRAM</li>
+                <li>Disipador y ventiladores</li>
+                <li>Salidas de video (HDMI, DisplayPort, etc.)</li>
+                <li>PCB (placa de circuito impreso)</li>
+            </ul>
+        </details>
+    </section>
+     <section class="marco">
+        <h2>Video Explicativo</h2>
+        <iframe width="500" height="280" src="https://www.youtube.com/embed/lSTKcpz6Ioo?si=xC6zAfdp9Ovh3wVP" frameborder="0" allowfullscreen></iframe>
+    </section>
+    <section class="marco">
+        <h2>Más información</h2>
+        <ul>
+            <li><a href="https://es.wikipedia.org/wiki/Unidad_de_procesamiento_gr%C3%A1fico" target="_blank">Wikipedia: GPU</a></li>
+            <li><a href="https://www.nvidia.com/es-la/geforce/graphics-cards/" target="_blank">Modelos NVIDIA GeForce</a></li>
+            <li><a href="https://www.amd.com/es/graphics" target="_blank">Modelos AMD Radeon</a></li>
+        </ul>
+    </section>
+    <footer>
+        © 2025 - Proyecto Hardware | Creado con ❤️
+    </footer>
+</body>
+</html>

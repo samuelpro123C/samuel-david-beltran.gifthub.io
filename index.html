@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Índice - Hardware</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 30px;
+            animation: fadeInDown 1.2s ease;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        li {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid #00c6ff;
+            border-radius: 15px;
+            padding: 20px 40px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(0, 198, 255, 0.5);
+        }
+
+        li:hover {
+            background: #00c6ff;
+            transform: scale(1.1);
+            box-shadow: 0 0 25px #00c6ff;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+            font-size: 1.5em;
+            font-weight: bold;
+            display: block;
+        }
+
+        a:hover {
+            color: #0f2027;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <h1>Índice de Discos duros internos y externos (SSD, M2, Nvme), mainboards, tarjetas graficas, memorias Ram.</h1>
+    <ul>
+    <li><a href="discos.html">💾 Discos Duros (SSD, M.2, NVMe)</a></li>
+    <li><a href="gpu.html">🎮 Tarjetas Gráficas</a></li>
+    <li><a href="ram.html">⚡ Memorias RAM</a></li>
+    <li><a href="mainboard.html">🖥️ Mainboards</a></li>
+    <li><a href="carrusel.html">🖼️ Carrusel de Imágenes</a></li>
+    </ul>
+
+    <footer>
+        © 2025 - Proyecto Hardware | Creado con ❤️
+    </footer>
+</body>
+</html>

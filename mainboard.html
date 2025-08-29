@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mainboards</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            animation: fadeInDown 1.2s ease;
+        }
+
+        nav a {
+            color: #00c6ff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        nav a:hover {
+            color: #fff;
+            text-shadow: 0 0 8px #00c6ff;
+        }
+
+        .marco {
+            background: rgba(255,255,255,0.08);
+            border: 2px solid #00c6ff;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,198,255,0.3);
+            padding: 25px 35px;
+            margin: 25px 0;
+            width: 90%;
+            max-width: 700px;
+            text-align: left;
+        }
+
+        h2 {
+            color: #00c6ff;
+            margin-top: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background: rgba(0,0,0,0.2);
+        }
+        th, td {
+            border: 1px solid #00c6ff;
+            padding: 10px 8px;
+            text-align: center;
+        }
+        th {
+            background: #00c6ff;
+            color: #0f2027;
+        }
+        tr:nth-child(even) {
+            background: rgba(0,198,255,0.08);
+        }
+
+        button {
+            background: #00c6ff;
+            color: #0f2027;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.3s, color 0.3s;
+        }
+        button:hover {
+            background: #fff;
+            color: #00c6ff;
+        }
+
+        details {
+            margin-top: 10px;
+        }
+        details ul {
+            margin: 10px 0 0 20px;
+        }
+
+        a {
+            color: #00c6ff;
+            text-decoration: none;
+        }
+        a:hover {
+            color: #fff;
+            text-shadow: 0 0 8px #00c6ff;
+        }
+
+        img {
+            display: block;
+            margin: 0 auto;
+            border-radius: 10px;
+            box-shadow: 0 0 15px #00c6ff44;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer {
+            margin: 40px 0 10px 0;
+            font-size: 0.9em;
+            opacity: 0.8;
+            text-align: center;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mainboards (Placas Base)</h1>
+        <nav><a href="index.html">Volver al índice</a></nav>
+    </header>
+    <section class="marco">
+        <h2>Función Principal</h2>
+        <p>La tarjeta madre sirve como la columna vertebral de una computadora, conectando e interconectando todos sus componentes principales como el procesador (CPU), la memoria RAM, las tarjetas de video (GPU), los discos duros y los puertos USB. Su función es permitir la comunicación entre estos componentes, distribuir la energía eléctrica y proporcionar los buses y ranuras necesarios para el funcionamiento y expansión del sistema. </p>
+        <details>
+            <summary><strong>¿Qué más hace una mainboard?</strong></summary>
+            <ul>
+                <li>Distribuye energía eléctrica a los componentes.</li>
+                <li>Permite la comunicación entre dispositivos mediante buses y puertos.</li>
+                <li>Incluye la BIOS/UEFI para la configuración básica del sistema.</li>
+                <li>Ofrece ranuras de expansión para tarjetas adicionales (sonido, red, etc.).</li>
+            </ul>
+        </details>
+    </section>
+    <section class="marco">
+        <h2>Comparación de Mainboards</h2>
+        <table>
+            <tr><th>Socket</th><th>Chipset</th><th>Compatibilidad</th><th>Precio</th></tr>
+            <tr><td>LGA 1700</td><td>Z790</td><td>Intel 12ª/13ª gen</td><td>Alto</td></tr>
+            <tr><td>AM5</td><td>X670</td><td>AMD Ryzen 7000</td><td>Alto</td></tr>
+            <tr><td>AM4</td><td>B550</td><td>AMD Ryzen 3000/5000</td><td>Medio</td></tr>
+        </table>
+        <button onclick="mostrarConsejo()">¿Cómo elegir una mainboard?</button>
+        <p id="consejo" style="display:none; color: #2a2; font-weight: bold;">Considera el tipo de procesador, cantidad de ranuras RAM, puertos disponibles y soporte para futuras actualizaciones.</p>
+    </section>
+    <section class="marco">
+        <h2>Imagen</h2>
+        <img src="img/mainboard1.jfif" alt="Placa Base" width="400">
+        <details>
+            <summary>Ver partes principales</summary>
+            <ul>
+                <li>Socket de CPU</li>
+                <li>Ranuras RAM</li>
+                <li>Slots PCIe</li>
+                <li>Conectores SATA/M.2</li>
+                <li>Chipset</li>
+                <li>Puertos traseros (USB, HDMI, etc.)</li>
+            </ul>
+        </details>
+    </section>
+     <section class="marco">
+        <h2>Video Explicativo</h2>
+        <iframe width="500" height="280" src="https://www.youtube.com/embed/l8avRfJa1PM?si=JbpXu4p191xlYkcV" frameborder="0" allowfullscreen></iframe>
+    </section>
+    <section class="marco">
+        <h2>Más información</h2>
+        <ul>
+            <li><a href="https://es.wikipedia.org/wiki/Placa_base" target="_blank">Wikipedia: Placa base</a></li>
+            <li><a href="https://www.intel.la/content/www/xl/es/gaming/resources/motherboard-buying-guide.html" target="_blank">Guía de compra de mainboards (Intel)</a></li>
+            <li><a href="https://www.amd.com/es/technologies/chipsets-socket-am5" target="_blank">Chipsets y sockets AMD</a></li>
+        </ul>
+    </section>
+    <script>
+    function mostrarConsejo() {
+        var p = document.getElementById('consejo');
+        p.style.display = (p.style.display === 'none') ? 'block' : 'none';
+    }
+    </script>
+    <footer>
+        © 2025 - Proyecto Hardware | Creado con ❤️
+    </footer>
+</body>
+</html>
